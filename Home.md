@@ -1,6 +1,6 @@
 ## Objectives
 
-By the end of this project, you will have learned:
+By the end of this benchmark, you will have learned:
 
 * How to set up a sane working environment for Git
   * Where can I download a copy of the Git software?
