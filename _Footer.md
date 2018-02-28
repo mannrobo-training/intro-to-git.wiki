@@ -17,3 +17,5 @@
     <td>Copyright &copy; 2018 Ben Godfrey, Some Rights Reserved.</td>
     </tr>
 </table>
+
+> _Disclaimer: The author not responsible for anything that happens as a result of following these instructions._
