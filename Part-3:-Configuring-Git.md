@@ -30,3 +30,6 @@ Run this command at your terminal:
 git config --global user.email "PUT.PRIVACY@EMAIL.HERE"
 ```
 
+# School Network Issues
+
+If you're using Git on a school-issued computer or on the school network, you're likely to see some security errors due to the usage of [SSL Inspection](https://www.paloaltonetworks.com/features/decryption). Let me know if you experience these issues -- we'll have to make a security exception by installing a the school's root certificate on your machine.
