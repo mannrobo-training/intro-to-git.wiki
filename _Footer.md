@@ -1,4 +1,4 @@
-<table style="width: 100%;">
+<table style="display: block; width: 100%;">
 <tr>
 <td rowspan=3>
 <img src="https://avatars0.githubusercontent.com/u/36903338?s=100&v=4">
