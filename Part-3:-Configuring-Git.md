@@ -4,6 +4,8 @@ Git uses your name and email address to mark the author of the changes. By setti
 
 This can be especially useful when collaborating on projects, so others can review changes and see who changed what.
 
+> **Be sure to keep the quotes when running these commands**
+
 # Setting your name
 
 Run this command at your terminal:
