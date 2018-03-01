@@ -157,7 +157,9 @@ For example, I decided that I want to keep the top version, so I resolved the co
 For more information on Git conflicts, see the [GitHub documentation on merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/).
 
 
+***
 
-# Final Exercise
-1. Delete the `delete-me.txt` file, then add/commit/push the change.
-2. Create a new text file of your own with the words "Hello World!" in the repository, then add/commit/push the change.
+
+> # Final Exercise
+> 1. Delete the `delete-me.txt` file, then add/commit/push the change.
+> 2. Create a new text file of your own with the words "Hello World!" in the repository, then add/commit/push the change.
