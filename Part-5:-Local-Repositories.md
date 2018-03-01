@@ -1,5 +1,12 @@
 Now that the trivial setup stuff is out of the way, this is where the real stuff starts!
 
+# Index
+* [Cloning Repositories](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#cloning-repositories)
+  * [Exerclise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise)
+* [Adding Changes](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#adding-changes)
+  * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-2)
+
+
 # Cloning Repositories
 
 In order to work with code from a repository, you must **clone** the repository to your local machine. By cloning the repository, you are making a copy of the repository on the remote (GitHub) for you to use on your computer.
@@ -26,7 +33,7 @@ Now that you've cloned the repository, you can use your favorite editors and too
 > 
 > Modify the `edit-me.txt` file with the correct answers to the simple math problems.
 
-# Committing Changes
+# Adding Changes
 
 Now that you've modified some files, you'll want to save a new checkpoint in the repository's history that includes your updated files. 
 
