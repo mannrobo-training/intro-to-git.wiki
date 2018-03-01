@@ -117,7 +117,7 @@ Push changes by running this command:
 ```
 git push
 ```
-> # Exercise
+> ## Exercise
 > 
 > Go ahead and push the commits you made up to GitHub.
 
