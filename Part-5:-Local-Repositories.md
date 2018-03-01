@@ -24,7 +24,7 @@ Now that you've cloned the repository, you can use your favorite editors and too
 
 > **Exercise**:
 > 
-> Modify the edit-me.txt file with the correct answers to the simple math problems.
+> Modify the `edit-me.txt` file with the correct answers to the simple math problems.
 
 # Committing Changes
 
@@ -34,6 +34,8 @@ First, let's verify that files were modified. You can see what changes have been
 
 ![image](https://user-images.githubusercontent.com/10427974/36822662-38699a82-1cc7-11e8-8abc-f437ed6aaf7c.png)
 
+### Notice that files not yet added/staged appear in RED.
+
 Next, you'll need to add the files that you wish to commit. Adding files will _stage_ them to be committed in their current state. If you make changes after adding a file, you'll have to add it again. 
 
 Add files using `git add FILENAME` like this:
@@ -41,7 +43,22 @@ Add files using `git add FILENAME` like this:
 git add robotControl.c
 ```
 
+You can also add all files that are in the current directory by running this command:
+```
+git add .
+```
+The `.` in that command represents the current folder.
+
+After adding the files, run `git status` again to see what changed. 
+
+![image](https://user-images.githubusercontent.com/10427974/36822850-3c9ade9e-1cc8-11e8-98f3-9ff43fc57c00.png)
+
+### Notice that the files you added now appear in GREEN.
+
 > **Exercise**
 > 
 > Add the `edit-me.txt` file that you just edited to the stage.
 
+# Making the Commit
+
+Remember that a **commit** is like a version checkpoint in a repository's history.
