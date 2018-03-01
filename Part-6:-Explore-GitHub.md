@@ -16,8 +16,23 @@ Every issue has a title, description, tags, asignee, milestone, and comment thre
 
 You can learn more Issues over at the [GitHub Documentation](https://guides.github.com/features/issues/).
 
+> ## Exercise
+> 
+> 1. Comment on the issue that I created on your repository.
+> 2. Close that issue.
+> 3. Make a new issue about anything you would like.
+> 4. Assign the issue to BenJetson.
+> 5. Try adding tags to your issue.
+
 # Projects
 
 Projects are a relatively new tool that allows you to use a Kanban-style workflow for working on your project. These boards put notes and issues as cards in columns for easy viewing. For example, putting cards in the "In Progress" column lets others know that you're currently working on something.
 
 You can learn more about Projects over at the [GitHub Documentation](https://help.github.com/articles/about-project-boards/).
+
+> ## Exercise
+> 
+> 1. Create a new project board for this repository.
+> 2. Add some cards just for fun.
+> 3. Add the issue that you just created to the board.
+> 4. Drag cards around to get familiar with how they work.
