@@ -61,4 +61,31 @@ After adding the files, run `git status` again to see what changed.
 
 # Making the Commit
 
-Remember that a **commit** is like a version checkpoint in a repository's history.
+Remember that a **commit** is like a version checkpoint in a repository's history. When you run `git commit`, you create a new checkpoint that includes changes made in the files you staged/added.
+
+If you run `git commit` and don't specify any options, you'll be taken to the text editor to finish up your commit message. Depending on your default text editor, whether it be `vim`, `nano`, `npp`, `code`, or something else, the interface will look different. 
+
+Instead, to avoid the hassle of firing up the text editor, we can use the `-m` option to pass in our commit message instead.
+
+**Commit Messages** are very important to your repository history. They should be 50 characters or less, and include a brief description of what changes you made. When you review the history, you'll see these messages and be able to determine what happened at various checkpoints. 
+
+An example of a good commit message might be...
+* `Fixed bug where claw opened too slowly`
+* `Updated motor configurations`
+* `Deleted code for lift that we removed from robot`
+* `Refactored the dri![image](https://user-images.githubusercontent.com/10427974/36822850-3c9ade9e-1cc8-11e8-98f3-9ff43fc57c00.png)
+ve code`
+
+Some examples of bad commit messages might be...
+* `Updated robot.c`
+* `Fixed stuff`
+* `Fixed a bug`
+* `Added some code`
+
+Additionally, there are some special keywords that you can include in a commit message to perform certain actions on GitHub. We'll discuss this more later when we get into GitHub's extra features.
+
+To perform a commit, run this command:
+```
+git commit -m "YOUR MESSAGE GOES HERE IN QUOTES"
+```
+
