@@ -99,3 +99,45 @@ After committing your changes, you can run `git status` again to verify that all
 > 1. Commit your changes to the `edit-me.txt` file and provide an appropriate message.
 > 2. After the commit, run `git status` again to verify that all changes were committed.
 
+# Synchronizing Changes
+
+Now you've made changes to your local repository on your machine. In order to share these changes with collaborators and send them up to GitHub, you must perform a **push**.
+
+Push changes by running this command:
+```
+git push
+```
+
+You also can pull down changes from the remote. For example, if a teammate modified a file and pushed their changes, you would want to download those changes to your local repository.
+
+If the remote has newer commits than the local repository, then you will not be allowed to push. To correct this, you will have to pull down the remote changes first.
+
+Pull changes by running this command:
+```
+git pull
+```
+
+Sometimes, when a file is modified on the remote and you pull down the changes, a conflict may arise. Git will alert you of this and mark up the conflicted file using conflict notation like this:
+
+```
+<<<<<<< HEAD
+9 - 3 = 6
+
+6 - 4 = 2
+=======
+9 - 2 = 
+>>>>>>> 9d189c14171562ebef0f8f9988ccf97fade3e4e1
+```
+
+You can view the conflict notation by opening the conflicted file in your editor. This can be quite intimidating at first to deal with. The top part (below the `<<<<<<< HEAD` and above the `=======`) is the version of the file that you have on your machine. The bottom part (below the `=======` and above the `>>>>>>> COMMIT-ID-HERE`) is the version from the remote. The number after the `>>>>>>>` represents the commit ID, which we discussed earlier.
+
+Just decide which part you want to keep, and delete the conflict markers. Then `add`, `commit`, and `push` again like you normally would. 
+
+For example, I decided that I want to keep the top version, so I resolved the conflict by deleting the other one and leaving only this:
+```
+9 - 3 = 6
+
+6 - 4 = 2
+```
+
+For more information on Git conflicts, see the [GitHub documentation on merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/).
