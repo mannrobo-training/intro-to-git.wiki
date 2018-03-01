@@ -14,7 +14,7 @@ You can get the link for cloning a repository from the GitHub website like this:
 
 ![image](https://user-images.githubusercontent.com/10427974/36822356-a700c094-1cc5-11e8-8f25-2b64ea58f1df.png)
 
-> **Exercise**:
+> ## Exercise
 > 
 > Use what you just learned above to clone your group's intro-to-git repository.
 
@@ -22,7 +22,7 @@ You can get the link for cloning a repository from the GitHub website like this:
 
 Now that you've cloned the repository, you can use your favorite editors and tools to modify the repository files. Just edit files as you normally would anything else on your computer. For example, you can use RobotC to open your `.c` files for easy editing. 
 
-> **Exercise**:
+> ## Exercise
 > 
 > Modify the `edit-me.txt` file with the correct answers to the simple math problems.
 
@@ -55,7 +55,7 @@ After adding the files, run `git status` again to see what changed.
 
 ### Notice that the files you added now appear in GREEN.
 
-> **Exercise**
+> ## Exercise
 > 
 > Add the `edit-me.txt` file that you just edited to the stage.
 
@@ -88,4 +88,14 @@ To perform a commit, run this command:
 ```
 git commit -m "YOUR MESSAGE GOES HERE IN QUOTES"
 ```
+Edit Message
+
+After committing your changes, you can run `git status` again to verify that all changes were committed. If you have no uncommitted changes, the bottom line will read `nothing to commit, working tree clean`.
+
+![image](https://user-images.githubusercontent.com/10427974/36823502-72f8b2a6-1ccb-11e8-9e3c-358f97d87f19.png)
+
+> ## Exercise
+> 
+> 1. Commit your changes to the `edit-me.txt` file and provide an appropriate message.
+> 2. After the commit, run `git status` again to verify that all changes were committed.
 
