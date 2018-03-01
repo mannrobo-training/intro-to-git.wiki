@@ -9,6 +9,7 @@ Now that the trivial setup stuff is out of the way, this is where the real stuff
   * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-3)
 * [Synchronizing Changes](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#synchronizing-changes)
   * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-4)
+* [Final Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#final-exercise)
 
 # Cloning Repositories
 
@@ -154,3 +155,9 @@ For example, I decided that I want to keep the top version, so I resolved the co
 ```
 
 For more information on Git conflicts, see the [GitHub documentation on merge conflicts](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/).
+
+
+
+# Final Exercise
+1. Delete the `delete-me.txt` file, then add/commit/push the change.
+2. Create a new text file of your own with the words "Hello World!" in the repository, then add/commit/push the change.
