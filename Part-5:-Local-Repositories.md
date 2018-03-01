@@ -34,4 +34,14 @@ First, let's verify that files were modified. You can see what changes have been
 
 ![image](https://user-images.githubusercontent.com/10427974/36822662-38699a82-1cc7-11e8-8abc-f437ed6aaf7c.png)
 
- 
+Next, you'll need to add the files that you wish to commit. Adding files will _stage_ them to be committed in their current state. If you make changes after adding a file, you'll have to add it again. 
+
+Add files using `git add FILENAME` like this:
+```
+git add robotControl.c
+```
+
+> **Exercise**
+> 
+> Add the `edit-me.txt` file that you just edited to the stage.
+
