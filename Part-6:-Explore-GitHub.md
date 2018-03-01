@@ -8,6 +8,12 @@ By now, I'm sure you noticed that GitHub provides a homepage for every repositor
 
 Every additional feature shown here can be found by using a link from the repository homepage.
 
+> ## Exercise
+> 
+> 1. Click on the Commits button and explore that page.
+> 2. Click on the colorful bar underneath the Commits button and see what happens.
+> 3. Notice how the README file appears at the bottom of the page. What happens when you click on README.md? Are these files the same?
+
 # Issues
 
 Issues are a great way of keeping track of problems that arise with your code. When you find a bug that needs to be fixed, you can create an issue about it that describes the problem. This makes sure that you don't forget about it and that other developers on your project also know about the problem. These are handy for keeping everyone on the same page in team projects.
