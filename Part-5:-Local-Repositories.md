@@ -5,7 +5,10 @@ Now that the trivial setup stuff is out of the way, this is where the real stuff
   * [Exerclise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise)
 * [Adding Changes](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#adding-changes)
   * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-2)
-
+* [Making the Commit](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#making-the-commit)
+  * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-3)
+* [Synchronizing Changes](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#synchronizing-changes)
+  * [Exercise](https://github.com/mannrobo-training/intro-to-git/wiki/Part-5:-Local-Repositories#exercise-4)
 
 # Cloning Repositories
 
@@ -114,6 +117,9 @@ Push changes by running this command:
 ```
 git push
 ```
+> # Exercise
+> 
+> Go ahead and push the commits you made up to GitHub.
 
 You also can pull down changes from the remote. For example, if a teammate modified a file and pushed their changes, you would want to download those changes to your local repository.
 
